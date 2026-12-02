@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b6b4f">
+<title>Panduan Guru — Jurnal Tahfidz SMP IT Al-Jumhuriyah</title>
+<meta name="description" content="Cara memasang dan memakai aplikasi Jurnal Tahfidz untuk guru tahfidz SMP IT Al-Jumhuriyah">
+<link rel="icon" type="image/png" href="icon-192.png">
+<style>
+  :root{--g:#0b6b4f;--g2:#0e8a65;--gold:#c9a227;--ink:#14251e;--mut:#5d6e66;--line:#dfe8e3;--bg:#f2f6f4;--soft:#e7f4ee}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,Arial,sans-serif}
+  header{background:radial-gradient(circle at 15% 0,#16a37a 0,transparent 50%),linear-gradient(135deg,#064e3a,var(--g));color:#fff;padding:28px 18px 26px;text-align:center}
+  header img{width:72px;height:72px;border-radius:18px;box-shadow:0 8px 20px #0005}
+  header .arab{color:#f3d77a;font-size:19px;margin-top:10px}
+  header h1{margin:4px 0 2px;font-size:24px}
+  header p{margin:0;opacity:.9;font-size:14px}
+  main{max-width:720px;margin:0 auto;padding:14px 14px 40px}
+  .link{display:block;background:#fff;border:2px dashed var(--g2);border-radius:16px;padding:14px;margin:-30px 4px 14px;text-align:center;position:relative;box-shadow:0 6px 18px #0b6b4f22}
+  .link small{display:block;color:var(--mut);font-size:13px}
+  .link a{font-weight:800;color:var(--g);word-break:break-all;font-size:17px}
+  nav{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+  nav a{flex:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:var(--g);text-decoration:none;font-weight:700;font-size:13px}
+  section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 16px 10px;margin-bottom:14px}
+  h2{display:flex;align-items:center;gap:10px;font-size:18px;margin:0 0 8px}
+  h2 .n{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--g);color:#fff;font-size:15px}
+  h3{font-size:15px;margin:14px 0 4px;color:var(--g)}
+  ol,ul{padding-left:22px;margin:6px 0 10px} li{margin:5px 0}
+  b.btn{display:inline-block;background:var(--g);color:#fff;border-radius:8px;padding:0 8px;font-size:14px;white-space:nowrap}
+  b.menu{background:var(--soft);color:var(--g);border-radius:6px;padding:0 6px;white-space:nowrap}
+  .tip{background:#fff8e1;border-left:4px solid var(--gold);border-radius:10px;padding:10px 12px;font-size:14px;margin:10px 0}
+  .ok{background:var(--soft);border-left:4px solid var(--g2);border-radius:10px;padding:10px 12px;font-size:14px;margin:10px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 12px}
+  th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+  th{background:var(--soft);color:var(--g)}
+  details{border-top:1px solid var(--line);padding:10px 0}
+  details:first-of-type{border-top:0}
+  summary{font-weight:700;cursor:pointer}
+  details p{margin:6px 0 0;color:#2b3a33;font-size:15px}
+  .cetak{display:block;width:100%;margin:6px 0 0;border:0;border-radius:14px;background:var(--g);color:#fff;font:700 15px inherit;padding:13px;cursor:pointer}
+  footer{text-align:center;color:var(--mut);font-size:13px}
+  @media print{
+    body{background:#fff;font-size:12.5px}
+    header{padding:14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    nav,.cetak{display:none}
+    .link{margin:10px 0}
+    section{break-inside:avoid;border-color:#ccc}
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon-192.png" alt="">
+  <div class="arab" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+  <h1>Panduan Guru · Jurnal Tahfidz</h1>
+  <p>SMP IT Al-Jumhuriyah · untuk Ustadz/Ustadzah pembimbing tahfidz</p>
+</header>
+
+<main>
+  <div class="link"><small>Alamat aplikasi (buka di Chrome atau Safari):</small>
+    <a href="./">arachmanpai-glitch.github.io/jurnal-tahfidz</a></div>
+
+  <nav>
+    <a href="#pasang">1. Pasang</a><a href="#masuk">2. Masuk</a><a href="#setoran">3. Input setoran</a>
+    <a href="#siswa">4. Data siswa</a><a href="#rapor">5. Rapor &amp; sertifikat</a><a href="#rekap">6. Rekap</a><a href="#tanya">Tanya jawab</a>
+  </nav>
+
+  <section id="pasang">
+    <h2><span class="n">1</span> Pasang aplikasi di HP</h2>
+    <p>Cukup sekali. Setelah terpasang, ikon <b>Jurnal Tahfidz</b> muncul di layar HP dan bisa dibuka seperti aplikasi biasa.</p>
+    <h3>HP Android (Chrome)</h3>
+    <ol>
+      <li>Buka alamat aplikasi di atas memakai <b>Chrome</b>.</li>
+      <li>Di bagian bawah muncul kartu <b>Pasang Jurnal Tahfidz</b>, ketuk <b class="btn">Pasang</b>.</li>
+      <li>Jika kartu tidak muncul: ketuk menu <b class="menu">⋮</b> di pojok kanan atas → <b class="menu">Instal aplikasi</b> / <b class="menu">Tambahkan ke layar utama</b>.</li>
+    </ol>
+    <h3>iPhone (Safari)</h3>
+    <ol>
+      <li>Buka alamat aplikasi memakai <b>Safari</b>.</li>
+      <li>Ketuk ikon <b class="menu">Bagikan ⬆</b> di bawah layar → <b class="menu">Tambah ke Layar Utama</b> → <b class="menu">Tambah</b>.</li>
+    </ol>
+    <div class="tip">Aplikasi membutuhkan <b>internet</b> karena semua setoran langsung tersimpan ke database sekolah.</div>
+  </section>
+
+  <section id="masuk">
+    <h2><span class="n">2</span> Masuk (login) &amp; ganti PIN</h2>
+    <ol>
+      <li>Isi <b>Username</b> dan <b>PIN</b> (angka) yang diberikan oleh Admin/Koordinator Tahfidz, lalu ketuk <b class="btn">Masuk</b>.</li>
+      <li>Segera ganti PIN: menu <b class="menu">Lainnya</b> → <b class="menu">Ganti PIN</b> → isi PIN lama dan PIN baru (4–8 angka) → <b class="btn">Simpan PIN</b>.</li>
+    </ol>
+    <div class="tip">Jangan bagikan PIN ke orang lain. Setiap setoran tercatat atas nama guru yang login.<br>
+      Salah PIN 5 kali berturut-turut membuat akun terkunci <b>10 menit</b>.</div>
+  </section>
+
+  <section id="setoran">
+    <h2><span class="n">3</span> Input setoran hafalan</h2>
+    <p>Ketuk tombol hijau <b class="btn">+ Setoran</b> di menu bawah (atau <b class="btn">+ Input Setoran Hafalan</b> di Beranda).</p>
+    <ol>
+      <li><b>Tanggal</b>: otomatis hari ini, bisa diubah jika mencatat setoran kemarin.</li>
+      <li><b>Kelas</b> → <b>Nama siswa</b>: hanya siswa halaqah Anda yang muncul.</li>
+      <li><b>Jenis setoran</b>:
+        <ul><li><b>Ziyadah</b> = hafalan baru</li><li><b>Murajaah</b> = mengulang hafalan lama</li><li><b>Tasmi'</b> = memperdengarkan hafalan (ujian)</li></ul></li>
+      <li><b>Juz</b>: juz bertanda <b>★</b> adalah target siswa tersebut.</li>
+      <li><b>Surah</b>, lalu <b>Ayat dari</b> – <b>Ayat sampai</b>.</li>
+      <li><b>Halaman dari</b> – <b>Halaman sampai</b> pada mushaf standar 604 halaman. Di bawah kolom ada petunjuk rentang halaman juz yang dipilih.</li>
+      <li><b>Penilaian (0–100)</b>: geser nilai <b>Kelancaran</b>, <b>Tajwid</b>, dan <b>Makhraj</b>.</li>
+      <li><b>Catatan guru</b> (opsional), misalnya "perhatikan mad thabi'i".</li>
+      <li>Ketuk <b class="btn">Simpan Setoran</b>. Selesai, data langsung masuk.</li>
+    </ol>
+    <h3>Cara aplikasi menilai</h3>
+    <table>
+      <tr><th>Rata-rata 3 aspek</th><th>Predikat</th></tr>
+      <tr><td>90 – 100</td><td><b>Mumtaz</b></td></tr>
+      <tr><td>80 – 89</td><td><b>Jayyid Jiddan</b></td></tr>
+      <tr><td>70 – 79</td><td><b>Jayyid</b></td></tr>
+      <tr><td>di bawah 70</td><td><b>Maqbul</b></td></tr>
+    </table>
+    <div class="ok">Rata-rata <b>≥ 70 (KKM)</b> → status <b>Lulus</b> dan ayatnya dihitung ke capaian juz.<br>
+      Di bawah KKM → status <b>Ulang</b>: tercatat di riwayat, tetapi belum menambah capaian. Siswa menyetor ulang ayat yang sama.</div>
+  </section>
+
+  <section id="siswa">
+    <h2><span class="n">4</span> Melihat perkembangan siswa</h2>
+    <ol>
+      <li>Ketuk menu <b class="menu">Siswa</b> di bawah, cari nama atau pilih kelas.</li>
+      <li>Ketuk nama siswa untuk membuka <b>Detail Siswa</b>:
+        <ul>
+          <li><b>Capaian per juz</b> (persen) dan surah yang sudah/belum tuntas.</li>
+          <li><b>Riwayat setoran</b> lengkap dengan nilai. Setoran yang salah input bisa dihapus (ikon tempat sampah) — hanya setoran yang Anda input sendiri.</li>
+          <li><b>Target</b>: atur target juz khusus untuk siswa tersebut, atau ketuk <b class="btn">Ikuti target kelas</b>.</li>
+        </ul></li>
+    </ol>
+    <div class="tip">Di <b>Beranda</b> ada daftar <b>Belum setor ≥ 7 hari</b>. Gunakan untuk mengingatkan siswa yang lama tidak menyetor.</div>
+  </section>
+
+  <section id="rapor">
+    <h2><span class="n">5</span> Rapor &amp; sertifikat</h2>
+    <h3>Rapor tahfidz</h3>
+    <ol>
+      <li>Buka <b>Detail Siswa</b> → ketuk <b class="btn">Rapor</b>.</li>
+      <li>Pilih rentang tanggal (default satu semester), isi catatan guru atau biarkan kosong untuk catatan otomatis.</li>
+      <li>Ketuk <b class="btn">Buat &amp; Cetak Rapor</b> → <b class="btn">Cetak / Simpan PDF</b>.</li>
+    </ol>
+    <h3>Sertifikat juz</h3>
+    <p>Tombol <b class="btn">Cetak Sertifikat Juz …</b> muncul otomatis di Detail Siswa ketika satu juz sudah <b>100%</b>. Nomor sertifikat tersimpan, jadi cetak ulang tetap memakai nomor yang sama.</p>
+    <div class="tip">Untuk menyimpan PDF dari HP: pada jendela cetak pilih printer <b>Simpan sebagai PDF</b>, lalu kirim lewat WhatsApp bila perlu.</div>
+  </section>
+
+  <section id="rekap">
+    <h2><span class="n">6</span> Rekap halaqah</h2>
+    <ol>
+      <li>Ketuk menu <b class="menu">Rekap</b> di bawah.</li>
+      <li>Pilih kelas dan periode (<b>Dari</b> – <b>Sampai</b>), ketuk <b class="btn">Tampilkan Rekap</b>.</li>
+      <li>Terlihat capaian, juz tuntas, jumlah setoran, dan rata-rata nilai tiap siswa. Ketuk <b class="btn">Cetak</b> untuk mencetak atau menyimpan PDF.</li>
+    </ol>
+    <p>Target juz per kelas bisa dilihat dan diatur di <b class="menu">Lainnya</b> → <b class="menu">Target Hafalan</b> (isi <b>1</b> untuk semua kelas 1, atau <b>1A</b> untuk satu kelas).</p>
+  </section>
+
+  <section id="tanya">
+    <h2><span class="n">?</span> Tanya jawab</h2>
+    <details><summary>Lupa PIN?</summary><p>Hubungi Admin/Koordinator Tahfidz. Admin akan membuatkan PIN baru, lalu segera ganti PIN Anda.</p></details>
+    <details><summary>Nama siswa tidak muncul saat input setoran?</summary><p>Siswa belum ditempatkan ke halaqah Anda. Minta Admin menempatkannya lewat menu Kelola Siswa.</p></details>
+    <details><summary>Salah memasukkan nilai atau ayat?</summary><p>Buka Detail Siswa → Riwayat setoran → hapus setoran yang salah, lalu input ulang dengan benar.</p></details>
+    <details><summary>Muncul pesan "Sesi berakhir"?</summary><p>Demi keamanan, sesi berakhir setelah sekitar 6 jam tidak dipakai. Cukup login kembali.</p></details>
+    <details><summary>Aplikasi tidak terbuka / layar putih?</summary><p>Periksa koneksi internet, tutup aplikasi lalu buka lagi. Jika masih bermasalah, buka alamat aplikasi langsung di Chrome/Safari.</p></details>
+    <details><summary>Apakah data aman?</summary><p>Ya. Data tersimpan di Google Sheets milik sekolah, hanya bisa diakses lewat login. Guru hanya melihat dan mengisi data siswa halaqahnya sendiri.</p></details>
+    <button class="cetak" onclick="print()">Cetak / simpan panduan ini sebagai PDF</button>
+  </section>
+
+  <footer>Jurnal Tahfidz · SMP IT Al-Jumhuriyah<br>Pertanyaan lain: hubungi Koordinator Tahfidz</footer>
+</main>
+</body>
+</html>
